@@ -1,1 +1,1 @@
-![ER-diagram](https://user-images.githubusercontent.com/9434066/50058767-40767680-018e-11e9-95cf-4d1ad29480c8.png)
+![ER-diagram](https://user-images.githubusercontent.com/9434066/50113409-df64a680-0252-11e9-9978-1592da09f8a9.png)
